@@ -1,0 +1,5 @@
+netauto-env/
+__pycache__/
+session.log
+test_delete.py
+*.pyc
